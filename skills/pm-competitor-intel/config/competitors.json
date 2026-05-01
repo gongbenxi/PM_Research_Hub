@@ -1,0 +1,39 @@
+{
+  "competitors": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "display_name": "OpenAI/ChatGPT",
+      "keywords": ["OpenAI", "ChatGPT", "GPT-4", "GPT-5", "Sora", "o1", "o3"],
+      "priority": "high"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "display_name": "Anthropic/Claude",
+      "keywords": ["Anthropic", "Claude", "claude-3", "claude-4"],
+      "priority": "high"
+    },
+    {
+      "id": "baidu-ai",
+      "name": "百度文心",
+      "display_name": "百度文心一言",
+      "keywords": ["文心一言", "百度AI", "ERNIE", "文心大模型"],
+      "priority": "medium"
+    },
+    {
+      "id": "alibaba-ai",
+      "name": "阿里通义",
+      "display_name": "阿里通义千问",
+      "keywords": ["通义千问", "阿里云AI", "通义", "Qwen"],
+      "priority": "medium"
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI",
+      "display_name": "Google Gemini",
+      "keywords": ["Gemini", "Google AI", "Bard", "PaLM"],
+      "priority": "medium"
+    }
+  ]
+}

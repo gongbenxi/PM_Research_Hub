@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Claude Code local config
+.claude/settings.local.json
+.claude/hooks/audit.log
+
+# Personal data
+.workbuddy/
+.learnings/
+
+# Generated reports
+reports/
+
+# Node
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# SQLite databases (runtime data)
+*.db
+
+# Generated HTML data outputs
+skills/*/data/index.html
+skills/*/data/*.json
+skills/*/data/*.html

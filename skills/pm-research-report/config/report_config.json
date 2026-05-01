@@ -1,0 +1,18 @@
+{
+  "report": {
+    "title": "PM 市场调研报告",
+    "author": "PM Research Assistant",
+    "domain_focus": ["AI", "电商"],
+    "competitor_focus": ["openai", "anthropic", "baidu-ai"],
+    "sections": {
+      "market_background": true,
+      "trend_analysis": true,
+      "competitor_comparison": true,
+      "insights": true,
+      "action_items": true
+    },
+    "output_formats": ["markdown", "html"],
+    "trend_top_n": 15,
+    "intel_window_hours": 48
+  }
+}
